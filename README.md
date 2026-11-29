@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,6 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+# Car-
+>>>>>>> 8148ad37d9c906e525baf0254b9e8fe8fa4772b6
