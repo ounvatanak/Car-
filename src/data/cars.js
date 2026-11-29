@@ -77,6 +77,19 @@ export const cars = [
     transmission: "Automatic",
     image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=1000",
     description: "An exotic supercar delivering dramatic styling and thrilling performance."
+  },
+  {
+    id: 7,
+    name: "Ferrari 296 GTB",
+    brand: "Ferrari",
+    category: "Sports",
+    year: 2025,
+    price: 322986,
+    speed: "205 mph",
+    power: "819 HP",
+    transmission: "Automatic",
+    image: "https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=1000",
+    description: "A striking Italian supercar combining hybrid performance, advanced aerodynamics and everyday usability."
   }
 ];
 
