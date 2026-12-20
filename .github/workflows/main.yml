@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Replace or add your runtime setup (e.g., actions/setup-node, actions/setup-python)
+      - name: Run build and checks
+        run: |
+          echo "Add your install, lint, test, and build commands here"
